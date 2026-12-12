@@ -17,4 +17,4 @@ redirect_from:
 
 ## Talks
 
-* [Synthetic category theory III: CaTT approach](https://www.mittag-leffler.se/seminar/ivan-kobe-synthetic-categories-iii/) ‣ Formalizing Higher Categories, Institut Mittag-Leffler, 10 June 2026
+* [Synthetic category theory III: CaTT approach](https://www.mittag-leffler.se/activities/formalizing-higher-categories/#recordings) ‣ Formalizing Higher Categories, Institut Mittag-Leffler, 10 June 2026
